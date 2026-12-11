@@ -1,0 +1,22 @@
+name: deploy-leaderboard
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Prepare KV and deploy
+        working-directory: worker
+        run: |
+          id=$(npx -y wrangler@4 kv namespace list | jq -r '.[]|select(.title=="isra-leaderboard-BOARD").id')
+          if [ -z "$id" ]; then
+            npx -y wrangler@4 kv namespace create BOARD
+            id=$(npx -y wrangler@4 kv namespace list | jq -r '.[]|select(.title=="isra-leaderboard-BOARD").id')
+          fi
+          sed -i "s/ضع_المعرّف_هنا/$id/" wrangler.toml
+          npx -y wrangler@4 deploy

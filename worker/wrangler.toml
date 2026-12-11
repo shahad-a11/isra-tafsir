@@ -1,0 +1,13 @@
+name = "isra-leaderboard"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# أنشئ المساحة بالأمر: npx wrangler kv namespace create BOARD
+# ثم ضع المعرّف الذي يظهر هنا
+[[kv_namespaces]]
+binding = "BOARD"
+id = "ضع_المعرّف_هنا"
+
+[vars]
+# ضع رابط موقعك (مثال: https://USER.github.io) أو اتركه "*" للسماح للجميع
+ALLOWED_ORIGIN = "https://shahad-a11.github.io"
