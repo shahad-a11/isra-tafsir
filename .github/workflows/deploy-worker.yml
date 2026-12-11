@@ -13,10 +13,10 @@ jobs:
       - name: Prepare KV and deploy
         working-directory: worker
         run: |
-          id=$(npx -y wrangler@4 kv namespace list | jq -r '.[]|select(.title=="isra-leaderboard-BOARD").id')
+          id=$(npx -y wrangler@4 kv namespace list | jq -r '.[]|select(.title=="BOARD").id')
           if [ -z "$id" ]; then
             npx -y wrangler@4 kv namespace create BOARD
-            id=$(npx -y wrangler@4 kv namespace list | jq -r '.[]|select(.title=="isra-leaderboard-BOARD").id')
+            id=$(npx -y wrangler@4 kv namespace list | jq -r '.[]|select(.title=="BOARD").id')
           fi
           sed -i "s/ضع_المعرّف_هنا/$id/" wrangler.toml
           npx -y wrangler@4 deploy
