@@ -10,6 +10,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
+      - name: Ensure workers.dev subdomain
+        run: |
+          H="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          acc=$(curl -s -H "$H" https://api.cloudflare.com/client/v4/accounts | jq -r '.result[0].id')
+          sub=$(curl -s -H "$H" https://api.cloudflare.com/client/v4/accounts/$acc/workers/subdomain | jq -r '.result.subdomain // empty')
+          if [ -z "$sub" ]; then
+            curl -s -X PUT -H "$H" -H "Content-Type: application/json" -d "{\"subdomain\":\"isra-$RANDOM\"}" https://api.cloudflare.com/client/v4/accounts/$acc/workers/subdomain | jq -c '{success,errors}'
+          fi
       - name: Prepare KV and deploy
         working-directory: worker
         run: |
