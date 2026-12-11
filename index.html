@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رحلة تفسير سورة الإسراء ٧٨–٨٧</title>
+<meta name="description" content="درس تفاعلي لتفسير سورة الإسراء من الآية 78 إلى 87: أوقات الصلوات الحقيقية لمدينتك، معاني الكلمات، سبب النزول، التجويد، واختبار مع لوحة متصدرين.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d24);--ink:light-dark(#12262d,#e9f1f2);--soft:light-dark(#4c6168,#9fb4b9);--sky:#0f4c5c;--sky2:light-dark(#e6f0f2,#12303a);--sun:#e8a33d;--ok:#2f8f5b;--bad:#c4473a;--line:light-dark(#d5e2e5,#24434d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"El Messiri",Tajawal,serif;line-height:1.15;margin:0 0 .4em}
+h2{font-size:clamp(28px,5vw,40px)}h3{font-size:21px}
+.w{max-width:1100px;margin:auto;padding:0 18px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.ay{font-family:Amiri,serif;font-size:clamp(22px,4vw,28px);line-height:2;color:var(--sky);text-align:center}
+@media(prefers-color-scheme:dark){.ay{color:#8fd0dd}}
+button,input{font:inherit;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--sky2);color:var(--ink);padding:8px 16px}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.btn{background:var(--sun);color:#1c1408;border:0;font-weight:700}
+.tag{display:inline-block;color:var(--soft);font-size:15px;margin-bottom:6px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.card{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--bg)}
+.done{border-color:var(--sun);box-shadow:0 0 0 2px var(--sun) inset}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#hero{background:linear-gradient(180deg,#7cc3d6 0%,#2f7f95 45%,#0f4c5c 75%,#0a2a35 100%);color:#fff;padding:40px 0 30px;border:0}
+#hero h1{font-size:clamp(34px,7vw,52px)}
+#hero p{margin:.2em 0;opacity:.92}
+#arc{width:100%;height:auto;display:block;margin:10px 0}
+#arc text{font:700 15px Tajawal,sans-serif;fill:#fff}
+#arc .pt{cursor:pointer}
+#pinfo{min-height:3.4em;text-align:center;font-size:16px}
+#city{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:8px}
+#city input{color:#fff;background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.4);width:170px}
+#city input::placeholder{color:#e3f2f5}
+#city button{background:rgba(255,255,255,.2);color:#fff;border-color:rgba(255,255,255,.4)}
+#live{text-align:center;font-size:15px;min-height:1.7em}
+
+#bar{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+#bar .w{display:flex;align-items:center;gap:12px;padding-block:8px}
+#nav{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none}
+#nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;padding:8px 12px;border-radius:99px;background:var(--sky2);white-space:nowrap}
+#nav a.cur{background:var(--sun);color:#1c1408;font-weight:700}
+#stars{flex:none;font-weight:700;color:var(--sun);font-size:15px}
+#prog{height:3px;background:var(--sun);width:0;transition:width .3s}
+
+.flip{text-align:center;cursor:pointer;min-height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.flip b{font-size:64px;font-family:"El Messiri",serif;color:var(--sun);line-height:1}
+.flip .back{display:none}.flip.open .back{display:block}.flip.open .front{display:none}
+.q{background:var(--sky2);border-radius:16px;padding:16px 18px;margin-top:18px}
+.q textarea{width:100%;margin-top:8px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;padding:10px;min-height:70px}
+
+.ph{cursor:pointer;border-radius:8px;padding:0 4px;transition:background .2s}
+.ph.on{background:color-mix(in srgb,var(--sun) 35%,transparent)}
+#prs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}
+#prs span{padding:10px 18px;border-radius:99px;border:2px solid var(--line);font-weight:700;transition:.2s;text-align:center}
+#prs span small{display:block;font-weight:400;color:var(--soft)}
+#prs span.on{background:var(--sun);border-color:var(--sun);color:#1c1408}
+#prs span.on small{color:#1c1408}
+
+.word{cursor:pointer;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.word .t{font-family:Amiri,serif;font-size:28px;color:var(--sky)}
+@media(prefers-color-scheme:dark){.word .t{color:#8fd0dd}}
+.word .m{display:none}.word.open .m{display:block}.word.open .h{display:none}
+.h{color:var(--soft);font-size:14px}
+
+.step{display:flex;gap:14px;align-items:flex-start;margin-bottom:12px}
+.step .n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-weight:700}
+.step[hidden]{display:none}
+
+.acc summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;min-height:44px;display:flex;align-items:center;gap:10px}
+.acc summary::before{content:"＋";color:var(--sun);font-weight:700}
+.acc[open] summary::before{content:"－"}
+.acc p{margin:.6em 0 0}
+.acc .num{margin-inline-start:auto;font-size:14px;color:var(--soft);font-weight:500}
+
+.ben{display:grid;gap:14px}
+.note{border-inline-start:4px solid var(--sun);padding:10px 16px;background:var(--sky2);border-radius:10px;margin-top:12px}
+.eq{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:14px 0;font-weight:700}
+.eq span{padding:10px 16px;border-radius:12px;background:var(--sky2)}
+.eq .r{background:var(--sun);color:#1c1408}
+.rev{margin-top:10px}.rev .a{display:none;margin-top:10px}.rev.open .a{display:block}
+ol{padding-inline-start:1.3em;margin:.4em 0}
+
+#tj .ay span{cursor:pointer;border-radius:8px;padding:0 3px}
+#tj .ay span.ok{background:color-mix(in srgb,var(--ok) 30%,transparent)}
+#tj .ay span.no{background:color-mix(in srgb,var(--bad) 25%,transparent)}
+#tjmsg{text-align:center;font-weight:700;min-height:1.7em}
+
+.opt{display:block;width:100%;text-align:start;margin-top:8px}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.no{background:var(--bad);color:#fff;border-color:var(--bad)}
+#score{font-size:22px;font-weight:700;text-align:center;margin-top:16px}
+#timer{height:8px;border-radius:9px;background:var(--sky2);overflow:hidden;margin:12px 0}
+#timer i{display:block;height:100%;background:var(--sun);width:100%}
+#qbox .opt{margin-top:10px}
+
+#lb ol{list-style:none;padding:0}
+#lb li{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--sky2);margin-bottom:8px}
+#lb li b{flex:none;width:32px;text-align:center;color:var(--sun)}
+#lb li span{flex:1}
+#lb li em{font-style:normal;font-weight:700}
+#lb .me{outline:2px solid var(--sun)}
+#nm{width:min(100%,260px)}
+
+#end{background:linear-gradient(180deg,#0f4c5c,#0a2a35);color:#fff;border:0}
+#end .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
+#end .n{font-family:"El Messiri",serif;font-size:40px;color:var(--sun);line-height:1}
+#end .ay{color:#fff}
+#final{text-align:center;font-size:20px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<section id="hero"><div class="w">
+  <span class="tag" style="color:#e3f2f5">الدرس ٢٤ · الوحدة العاشرة · سورة الإسراء</span>
+  <h1>تفسير سورة الإسراء<br>من الآية ٧٨ إلى الآية ٨٧</h1>
+  <p>رحلةٌ تبدأ مع دُلوك الشمس… وتنتهي عند سرّ الروح</p>
+  <svg id="arc" viewBox="0 0 800 300" role="img" aria-label="مسار الشمس وأوقات الصلوات الخمس">
+    <path d="M40 250 Q400 -70 760 250" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-dasharray="6 8"/>
+    <line x1="0" y1="250" x2="800" y2="250" stroke="#fff" stroke-opacity=".6"/>
+    <circle id="sun" r="11" fill="#fff6c9" stroke="#e8a33d" stroke-width="3" visibility="hidden"/>
+  </svg>
+  <div id="pinfo">اضغط على أي نقطة في مسار الشمس لتعرف الصلاة ووقتها</div>
+  <div id="city">
+    <input id="cityIn" placeholder="مدينتك (مثال: الرياض)" aria-label="اسم المدينة">
+    <button id="cityBtn">أوقات الصلاة في مدينتي</button>
+    <button id="geoBtn">موقعي الحالي</button>
+  </div>
+  <p id="live" aria-live="polite">اكتب مدينتك لتظهر أوقات الصلاة الحقيقية اليوم ومكان الشمس الآن في المسار.</p>
+  <p style="text-align:center;margin-top:14px"><button class="btn" onclick="document.getElementById('s1').scrollIntoView({behavior:'smooth'})">ابدأ الرحلة</button></p>
+</div></section>
+
+<div id="bar"><div class="w"><nav id="nav"></nav><span id="stars">★ ٠</span></div><div id="prog"></div></div>
+
+<section id="s1"><div class="w">
+  <span class="tag">المحطة ١</span><h2>تمهيد: كم صلاةً فُرضت أول مرة؟</h2>
+  <p>اضغط على البطاقتين بالترتيب لتكشف القصة.</p>
+  <div class="grid">
+    <div class="card flip" data-star="f50" tabindex="0" role="button"><div class="front"><b>؟</b><p>أول ما فُرض</p></div><div class="back"><b>٥٠</b><p>صلاةً في اليوم والليلة، فُرضت ليلة المعراج والنبي ﷺ في السماء السابعة</p></div></div>
+    <div class="card flip" data-star="f5" tabindex="0" role="button"><div class="front"><b>؟</b><p>ثم صارت</p></div><div class="back"><b>٥</b><p>صلواتٍ بأجر خمسين، بعد أن راجع النبي ﷺ ربَّه رحمةً بأمته</p></div></div>
+  </div>
+  <div class="q"><strong>سؤال للنقاش:</strong> ماذا يدلّ عليه أن الصلاة فُرضت في السماء ليلة المعراج؟
+    <textarea aria-label="أكتب إجابتك" placeholder="اكتب تأمّلك هنا (يبقى على جهازك فقط)…" data-note="n1"></textarea></div>
+</div></section>
+
+<section id="s2"><div class="w">
+  <span class="tag">المحطة ٢</span><h2>آيةٌ واحدة جمعت الصلوات الخمس</h2>
+  <p>اضغط على كل جزء من الآية لترى الصلوات التي يدلّ عليها (ومواقيتها اليوم إن حدّدت مدينتك).</p>
+  <p class="ay"><span class="ph" tabindex="0" role="button" data-p="1,2,3,4">أَقِمِ الصَّلَاةَ لِدُلُوكِ الشَّمْسِ إِلَىٰ غَسَقِ اللَّيْلِ</span> <span class="ph" tabindex="0" role="button" data-p="0">وَقُرْآنَ الْفَجْرِ</span> ۖ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا ﴿٧٨﴾</p>
+  <div id="prs"><span>الفجر</span><span>الظهر</span><span>العصر</span><span>المغرب</span><span>العشاء</span></div>
+</div></section>
+
+<section id="s3"><div class="w">
+  <span class="tag">المحطة ٣</span><h2>معاني الكلمات</h2>
+  <p>فكّر في المعنى أولًا، ثم اضغط البطاقة لتتحقق.</p>
+  <div class="grid" id="words"></div>
+</div></section>
+
+<section id="s4"><div class="w">
+  <span class="tag">المحطة ٤</span><h2>سبب النزول: قصة نزول آية الروح</h2>
+  <div id="story"></div>
+  <button class="btn" id="next">ماذا حدث بعد ذلك؟</button>
+</div></section>
+
+<section id="s5"><div class="w">
+  <span class="tag">المحطة ٥</span><h2>محاور الآيات ٨٢–٨٧</h2>
+  <p>افتح كل محور لتقرأ معناه.</p>
+  <div class="grid" id="axes"></div>
+</div></section>
+
+<section id="s6"><div class="w">
+  <span class="tag">المحطة ٦</span><h2>فوائد وأحكام</h2>
+  <div class="ben">
+    <div class="card"><h3>تعظيم أمر الصلاة</h3><p>الركن الثاني من أركان الإسلام وعموده، وأول ما يُحاسَب عنه العبد يوم القيامة، وآخر ما أوصى به النبي ﷺ أمته؛ ومن تركها أو تهاون بها فهو على خطرٍ عظيم.</p></div>
+    <div class="card"><h3>شأن صلاة الفجر</h3><p>تشهدها ملائكة الليل وملائكة النهار، والمحافظة عليها دليل قوة الإيمان، والتهاون بها من علامات النفاق.</p><p>«مَن صلّى صلاةَ الصبح فهو في ذمّة الله» <small>رواه مسلم (657)</small></p>
+      <div class="note"><strong>فائدة لغوية:</strong> (عسى) تفيد الرجاء، لكنها إذا جاءت من الله فهي واجبة متحققة، عدا موضعٍ واحد في سورة التحريم؛ لأنها تفيد الإطماع، والله أكرم من أن يُطمِع أحدًا ثم لا يعطيه.</div></div>
+    <div class="card"><h3>أستدعي معلوماتي: أين الشفاعة في آيات الدرس؟</h3>
+      <div class="rev" data-star="shafa"><button>اكشف الإجابة</button><div class="a">
+        <p class="ay">عَسَىٰ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا ﴿٧٩﴾</p>
+        <p>المقام المحمود هو <strong>الشفاعة العظمى</strong> في أهل الموقف ليُقضى بينهم. والشفاعات الخاصة بالنبي ﷺ ثلاث:</p>
+        <ol><li>الشفاعة العظمى، وهي المقصودة في الآية</li><li>الشفاعة لأهل الجنة أن يدخلوها</li><li>الشفاعة لعمّه أبي طالب في تخفيف العذاب عنه</li></ol></div></div></div>
+    <div class="grid">
+      <div class="card"><h3>للباطل جولة… ثم يزهق</h3><p>من سنن الله دوام الصراع بين الحق والباطل؛ قد تكون للباطل صولةٌ وجولة، لكنه يتقهقر ويضمحلّ عند ظهور الحق، ولا يروج إلا حيث يغيب العلم بآيات الله.</p><p class="ay" style="font-size:21px">بَلْ نَقْذِفُ بِالْحَقِّ عَلَى الْبَاطِلِ فَيَدْمَغُهُ فَإِذَا هُوَ زَاهِقٌ <small>[الأنبياء: ١٨]</small></p></div>
+      <div class="card"><h3>المؤمن بين الشكر والصبر</h3><p>جعل الله أحوال المؤمن كلها خيرًا ورفعة: إن تجدّدت له نعمة شكر الله عليها وعرف حقه فيها، وإن أصابته شدة أو كرب صبر ورضي بقضاء الله وقدره؛ فهو في الحالين على خير عظيم.</p></div>
+    </div>
+    <div class="card"><h3>القرآن شفاءٌ للقلوب والأبدان</h3>
+      <div class="grid"><div><strong>شفاء القلوب</strong><br>من الشبهات والشهوات</div><div><strong>شفاء الأبدان</strong><br>بالرقية الشرعية</div></div>
+      <p>«كان رسول الله ﷺ إذا مرض أحدٌ من أهله نفث عليه بالمعوّذات» <small>رواه مسلم (2192)</small></p>
+      <p><strong>معلومة إثرائية:</strong> لماذا يتفاوت الناس في الانتفاع بالرقية؟</p>
+      <div class="eq"><span>قبول المريض</span>+<span>همّة الراقي</span>=<span class="r">الشفاء بإذن الله</span></div>
+      <p>كالدواء الحسّي: ينفع البدن بقدر قبوله له. والآيات والأدعية نافعة شافية في نفسها، لكنها تتطلب قبول نفس المريض وقوة همّة الراقي. <small>(يُنظر: الجواب الكافي لابن القيم، ص 9)</small></p></div>
+    <div class="card"><h3>قطرةٌ من بحر: سعة علم الله</h3>
+      <p>«ما نقص علمي وعلمُك من علم الله إلا مثل ما نقص هذا العصفور بمنقاره من البحر»</p>
+      <p style="color:var(--soft)">قالها الخضر لموسى عليهما السلام حين نقر عصفورٌ في البحر نقرة أو نقرتين. رواه البخاري (3401)، ومسلم (2380)</p>
+      <p class="ay">وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا ﴿٨٥﴾</p></div>
+    <div class="grid">
+      <div class="card"><h3>أدبٌ في السؤال</h3><p>الآية تردع من يسأل تعنّتًا وتعجيزًا، ويترك السؤال عن المهم الذي يحتاجه وينفعه.</p></div>
+      <div class="card"><h3>الروح خلقٌ من خلق الله</h3><p>هي من جملة مخلوقاته التي أمرها أن تكون فكانت، فليس في السؤال عن كُنهها كبير فائدة.</p></div>
+      <div class="card"><h3>منهجٌ للمعلّم والمسؤول</h3><p>إذا سُئل عن أمرٍ الأولى بالسائل غيرُه، أعرض عن جوابه ودلّه على ما يحتاج إليه ويرشده إلى ما ينفعه.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="s7"><div class="w" id="tj">
+  <span class="tag">المحطة ٧</span><h2>أجوّد تلاوتي: المدّ المتصل</h2>
+  <div class="eq"><span>حرف مدّ</span>+<span>همزة</span>+<span>في كلمةٍ واحدة</span>=<span class="r">مدّ متصل</span></div>
+  <p style="text-align:center"><strong>حكمه: واجب</strong>، يُمدّ ٤ أو ٥ حركات (ويجوز ٦ عند الوقف)</p>
+  <div class="q"><strong>تحدٍّ:</strong> اضغط على الكلمتين اللتين فيهما مدّ متصل في الآيتين.</div>
+  <p class="ay" id="tjv"></p>
+  <p id="tjmsg" aria-live="polite"></p>
+  <p style="color:var(--soft);text-align:center">بالتعاون مع مجموعتك: ارسم خطًّا تحت الموضعين في المصحف، ثم طبّق المدّ أثناء التلاوة.</p>
+</div></section>
+
+<section id="s8"><div class="w">
+  <span class="tag">المحطة ٨</span><h2>تحدّي الأسئلة</h2>
+  <p>٦ أسئلة، لكل سؤال ٢٠ ثانية. كلما أجبت أسرع وتتابعت إجاباتك الصحيحة زادت نقاطك.</p>
+  <div id="qbox"><p style="text-align:center"><button class="btn" id="qstart">ابدأ التحدّي</button></p></div>
+  <p id="score" aria-live="polite"></p>
+  <h3 style="margin-top:28px">أتأمّل وأجيب</h3>
+  <p>اكتب إجابتك في دفترك أولًا، ثم اكشف الإجابة.</p>
+  <div class="grid" id="open"></div>
+</div></section>
+
+<section id="s9"><div class="w">
+  <span class="tag">المحطة ٩</span><h2>أقدّم مشروعًا: الرقية الشرعية والدجالون</h2>
+  <p>قد يستغلّ بعض الدجالين تعلّق الناس بالرقية الشرعية؛ اكتب مقالًا يتناول النقاط الآتية، ثم شارك زملاءك ما كتبت بعد إجازته من معلمك.</p>
+  <div class="grid" id="proj"></div>
+</div></section>
+
+<section id="lb"><div class="w">
+  <span class="tag">لوحة الشرف</span><h2>المتصدّرون</h2>
+  <p>نقاطك = نجوم الرحلة × ١٠ + نقاط تحدّي الأسئلة. أدخل اسمًا مستعارًا (لا تكتب اسمك الحقيقي أو بيانات شخصية).</p>
+  <p><input id="nm" maxlength="20" placeholder="اسمك المستعار" aria-label="اسمك المستعار"> <button class="btn" id="submit">سجّل نقاطي</button> <button id="share">شارك الدرس</button></p>
+  <p id="lbmsg" aria-live="polite" style="color:var(--soft)"></p>
+  <ol id="lbl"></ol>
+</div></section>
+
+<section id="end"><div class="w">
+  <span class="tag" style="color:#cfe6eb">المحطة ١٠</span><h2>ختام الدرس: ثلاث رسائل تحملها معك</h2>
+  <div class="grid">
+    <div class="card"><div class="n">١</div><p>صلاتك في وقتها… والفجر صلاةٌ مشهودة</p></div>
+    <div class="card"><div class="n">٢</div><p>القرآن شفاءٌ ورحمة لمن أقبل عليه</p></div>
+    <div class="card"><div class="n">٣</div><p>مهما تعلّمنا… فما أوتينا من العلم إلا قليلًا</p></div>
+  </div>
+  <p style="text-align:center;margin-top:24px">ومن دعاء الآيات:</p>
+  <p class="ay">رَّبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَل لِّي مِن لَّدُنكَ سُلْطَانًا نَّصِيرًا ﴿٨٠﴾</p>
+  <p id="final"></p>
+  <p style="text-align:center"><button id="reset" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.4)">ابدأ الرحلة من جديد</button></p>
+</div></section>
+
+<script>
+{
+// عنوان خدمة لوحة المتصدرين المشتركة (GET ثم POST بصيغة JSON). اتركه فارغًا لتبقى اللوحة على الجهاز فقط.
+const API='';
+
+const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='isra78-stars',QK='isra78-quiz',NK='isra78-name',LK='isra78-board';
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let got=new Set(load(KEY,[]));
+let quizPts=load(QK,0);
+let TOTAL=0;
+const star=id=>{if(!id||got.has(id))return;got.add(id);save(KEY,[...got]);paint()};
+const points=()=>got.size*10+quizPts;
+const paint=()=>{$('#stars').textContent='★ '+ar(got.size)+' / '+ar(TOTAL);
+  $('#prog').style.width=Math.min(100,got.size/TOTAL*100)+'%';
+  $$('[data-star]').forEach(e=>e.classList.toggle('done',got.has(e.dataset.star)));
+  $('#final').textContent=got.size>=TOTAL?'أحسنت! أكملت الرحلة وجمعت كل النجوم ★ نقاطك: '+ar(points()):'جمعت '+ar(got.size)+' من '+ar(TOTAL)+' نجمة. ارجع للمحطات لتكمل الباقي.'};
+
+// nav + current section highlight
+const st=[['s1','تمهيد'],['s2','آية ٧٨'],['s3','الكلمات'],['s4','سبب النزول'],['s5','المحاور'],['s6','الفوائد'],['s7','التجويد'],['s8','التحدّي'],['s9','المشروع'],['lb','المتصدرون'],['end','الختام']];
+$('#nav').innerHTML=st.map(([i,t])=>`<a href="#${i}">${t}</a>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('#nav a').forEach(a=>{const c=a.getAttribute('href')=='#'+e.target.id;a.classList.toggle('cur',c);if(c)a.scrollIntoView({inline:'center',block:'nearest'})})}),{rootMargin:'-45% 0px -50% 0px'});
+st.forEach(([i])=>io.observe($('#'+i)));
+
+// sun arc + real prayer times
+const pr=[['الفجر','من طلوع الفجر الصادق: «وَقُرْآنَ الْفَجْرِ»',.04],['الظهر','عند دُلوك الشمس: زوالها وميلها عن وسط السماء',.5],['العصر','بعد الظهر، والشمس تميل نحو الغروب',.72],['المغرب','عند غروب الشمس',.97],['العشاء','حين غَسَق الليل: ظلمته',1]];
+const svg=$('#arc'),NS='http://www.w3.org/2000/svg';
+const P=t=>[(1-t)**2*40+2*(1-t)*t*400+t*t*760,(1-t)**2*250+2*(1-t)*t*(-70)+t*t*250];
+let times=null;
+const info=i=>{const[n,d]=pr[i];$('#pinfo').innerHTML=`<strong>${n}:</strong> ${d}`+(times?` — اليوم عندك: <strong>${ar(times[i])}</strong>`:'');star('arc'+i)};
+pr.forEach(([n,d,t],i)=>{let[x,y]=P(t);if(i==4){x=770;y=280}if(i==0){y=244}
+  const g=document.createElementNS(NS,'g');g.setAttribute('class','pt');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',n);
+  g.innerHTML=`<circle cx="${x}" cy="${y}" r="${i==1?22:14}" fill="${i==4?'#c9d8ff':'#ffd27a'}" stroke="#fff" stroke-width="2"/><text x="${x}" y="${i==1?y+44:(i==4?y-20:y-24)}" text-anchor="middle">${n}</text>`;
+  g.addEventListener('click',()=>info(i));g.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();info(i)}});svg.appendChild(g)});
+
+const mins=s=>{const[h,m]=s.slice(0,5).split(':').map(Number);return h*60+m};
+function applyTimes(tm,label){
+  times=[tm.Fajr,tm.Dhuhr,tm.Asr,tm.Maghrib,tm.Isha].map(s=>s.slice(0,5));
+  $$('#prs span').forEach((c,i)=>{c.innerHTML=pr[i][0]+`<small>${ar(times[i])}</small>`});
+  // مكان الشمس بين الفجر والمغرب بحسب الوقت الحالي في المدينة المختارة
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:tm.tz})),cur=now.getHours()*60+now.getMinutes();
+  const a=mins(times[0]),b=mins(times[3]),sun=$('#sun');
+  let names=['الفجر','الظهر','العصر','المغرب','العشاء'],idx=-1;times.forEach((t,i)=>{if(cur>=mins(t))idx=i});
+  const nextI=(idx+1)%5;
+  $('#live').textContent=`${label}: الآن وقت ${idx<0?'ما قبل الفجر (بعد العشاء)':names[idx]}، والصلاة القادمة ${names[nextI]} عند ${ar(times[nextI])}`;
+  if(cur>=a&&cur<=b){const[x,y]=P((cur-a)/(b-a)*.93+.04);sun.setAttribute('cx',x);sun.setAttribute('cy',y);sun.setAttribute('visibility','visible')}else sun.setAttribute('visibility','hidden');
+}
+async function byUrl(url,label){
+  $('#live').textContent='جارٍ التحميل…';
+  try{const r=await fetch(url),j=await r.json();if(j.code!==200)throw 0;applyTimes({...j.data.timings,tz:j.data.meta.timezone},label)}
+  catch(e){$('#live').textContent='تعذّر جلب الأوقات. تأكد من اسم المدينة أو من الاتصال بالإنترنت.'}
+}
+$('#cityBtn').addEventListener('click',async()=>{const c=$('#cityIn').value.trim();if(!c)return;
+  $('#live').textContent='جارٍ البحث…';
+  try{const g=await(await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&q='+encodeURIComponent(c))).json();if(!g[0])throw 0;
+    byUrl(`https://api.aladhan.com/v1/timings?latitude=${g[0].lat}&longitude=${g[0].lon}&method=4`,esc(c))}
+  catch(e){$('#live').textContent='لم أجد هذه المدينة. جرّب اسمًا آخر.'}});
+$('#cityIn').addEventListener('keydown',e=>{if(e.key=='Enter')$('#cityBtn').click()});
+$('#geoBtn').addEventListener('click',()=>{if(!navigator.geolocation){$('#live').textContent='المتصفح لا يدعم تحديد الموقع.';return}
+  navigator.geolocation.getCurrentPosition(p=>byUrl(`https://api.aladhan.com/v1/timings?latitude=${p.coords.latitude}&longitude=${p.coords.longitude}&method=4`,'موقعك'),()=>{$('#live').textContent='لم يُسمح بتحديد الموقع؛ اكتب اسم مدينتك بدلًا من ذلك.'})});
+
+// flips
+$$('.flip').forEach(c=>{const go=()=>{c.classList.toggle('open');star(c.dataset.star)};c.addEventListener('click',go);c.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}})});
+
+// notes (local only)
+$$('[data-note]').forEach(t=>{t.value=load('isra78-'+t.dataset.note,'');t.addEventListener('input',()=>save('isra78-'+t.dataset.note,t.value))});
+
+// ayah 78
+const chips=$$('#prs span');
+$$('.ph').forEach(p=>{const go=()=>{$$('.ph').forEach(x=>x.classList.toggle('on',x==p));const on=p.dataset.p.split(',').map(Number);chips.forEach((c,i)=>c.classList.toggle('on',on.includes(i)));star('a78'+p.dataset.p.length)};
+  p.addEventListener('click',go);p.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}})});
+
+// words
+const W=[['دُلُوكِ الشَّمْسِ','زوالها وميلها عن وسط السماء'],['غَسَقِ اللَّيْلِ','ظلمة الليل'],['مَشْهُودًا','تشهده ملائكة الليل وملائكة النهار'],['نَأَىٰ بِجَانِبِهِ','ابتعد عن منهج الله تكبّرًا وإعراضًا'],['شَاكِلَتِهِ','طريقته وما يناسبه من الأخلاق والأحوال']];
+$('#words').innerHTML=W.map(([w,m],i)=>`<button class="card word" data-star="w${i}"><span class="t">${w}</span><span class="h">اضغط لترى المعنى</span><span class="m">${m}</span></button>`).join('');
+$$('.word').forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('open');star(b.dataset.star)}));
+
+// story
+const S=[['في حرثٍ (أرضٍ مزروعة)','كان ابن مسعود رضي الله عنه يمشي مع النبي ﷺ وهو متكئ على عسيب (جريدة نخل).'],['سؤالٌ للاختبار','مرّ نفرٌ من اليهود، فقال بعضهم لبعض: سَلُوه عن الروح، فسأله أحدهم.'],['صمتٌ وانتظار','سكت النبي ﷺ فلم يردّ عليه شيئًا، فعلم ابن مسعود أنه يُوحى إليه، فقام مكانه.'],['نزل الوحي','<span class="ay" style="display:block;text-align:start">وَيَسْأَلُونَكَ عَنِ الرُّوحِ ۖ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا</span><small>رواه البخاري (4721)، ومسلم (2794)</small>']];
+$('#story').innerHTML=S.map(([t,d],i)=>`<div class="step" ${i?'hidden':''}><span class="n">${ar(i+1)}</span><div><strong>${t}</strong><br>${d}</div></div>`).join('');
+let si=0;$('#next').addEventListener('click',e=>{const s=$$('.step');si++;if(si<s.length){s[si].hidden=false;s[si].scrollIntoView({behavior:'smooth',block:'nearest'})}if(si>=s.length-1){e.target.hidden=true;star('story')}});
+
+// axes
+const A=[['القرآن شفاء','٨٢','شفاءٌ لأمراض القلوب من الشهوات والشبهات، ورحمةٌ للمؤمنين، ولا يزيد المكذبين إلا خسارة.'],['بين النعمة والشدة','٨٣','الغافل إذا أنعم الله عليه فرح وبطر وأعرض عن الشكر، وإذا أصابته شدة يئس من رحمة ربه.'],['كلٌّ على شاكلته','٨٤','كل إنسان يعمل بما يناسبه من الأخلاق والأحوال، والله أعلم بمن يصلح للهداية فيهديه.'],['سرّ الروح','٨٥','الروح من مخلوقات الله التي استأثر بعلمها، فلا يعلم حقيقتها إلا هو سبحانه.'],['نعمة الوحي','٨٦–٨٧','القرآن نعمةٌ وفضل؛ لو شاء الله لمحاه من قلب النبي ﷺ، لكنه أثبته فيه رحمةً منه وتفضّلًا.']];
+$('#axes').innerHTML=A.map(([t,n,d],i)=>`<details class="card acc" data-star="x${i}"><summary>${t}<span class="num">الآية ${n}</span></summary><p>${d}</p></details>`).join('');
+$$('.acc').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)star(d.dataset.star)}));
+
+// reveal
+const revs=sel=>$$(sel).forEach(b=>b.addEventListener('click',()=>{const r=b.parentElement;r.classList.toggle('open');b.textContent=r.classList.contains('open')?'إخفاء الإجابة':'اكشف الإجابة';star(r.dataset.star)}));
+revs('.rev>button');
+
+// tajweed
+const V=[['وَقُلْ'],['جَاءَ',1],['الْحَقُّ'],['وَزَهَقَ'],['الْبَاطِلُ'],['﴿٨١﴾ ·'],['مَا'],['هُوَ'],['شِفَاءٌ',1],['وَرَحْمَةٌ'],['لِّلْمُؤْمِنِينَ'],['﴿٨٢﴾']];
+$('#tjv').innerHTML=V.map(([w,k])=>w.startsWith('﴿')?w:`<span data-k="${k?1:0}" tabindex="0" role="button">${w}</span>`).join(' ');
+let found=0;$$('#tjv span').forEach(s=>{const go=()=>{if(s.dataset.k==1){if(!s.classList.contains('ok')){s.classList.add('ok');found++}$('#tjmsg').textContent=found>=2?'ممتاز! ألفُ مدٍّ بعدها همزة في كلمة واحدة في الموضعين.':'صحيح، بقي موضع واحد.';if(found>=2)star('tj')}else{s.classList.add('no');setTimeout(()=>s.classList.remove('no'),700);$('#tjmsg').textContent='ليست هذه؛ ابحث عن ألف مدّ بعدها همزة.'}};
+  s.addEventListener('click',go);s.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}})});
+
+// timed quiz
+const Q=[['ما معنى «دُلوك الشمس»؟',['طلوعها من المشرق','زوالها وميلها عن وسط السماء','غروبها واختفاؤها'],1],['لماذا وُصف قرآن الفجر بأنه «مشهود»؟',['يشهده الناس في المساجد','تشهده ملائكة الليل وملائكة النهار','يُقرأ جهرًا'],1],['ما المقصود بالمقام المحمود في الآية ٧٩؟',['الشفاعة العظمى','دخول الجنة','رحلة المعراج'],0],['من الذين سألوا النبي ﷺ عن الروح؟',['نفرٌ من اليهود','كفار قريش','بعض الصحابة'],0],['ما حكم المدّ المتصل؟',['جائز','واجب','لازم'],1],['ما معنى «نأى بجانبه»؟',['اقترب وتواضع','ابتعد عن منهج الله تكبّرًا وإعراضًا','نام على جنبه'],1]];
+const LIM=20;let qi=0,right=0,streak=0,run=0,tm=null;
+const rand=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+function ask(){
+  clearInterval(tm);
+  if(qi>=Q.length){const best=Math.max(quizPts,run);quizPts=best;save(QK,quizPts);
+    $('#qbox').innerHTML=`<p style="text-align:center"><button class="btn" id="qstart">أعد التحدّي</button></p>`;$('#qstart').onclick=begin;
+    $('#score').textContent=`أجبت ${ar(right)} من ${ar(Q.length)} بصحيحة · نقاط هذه المحاولة ${ar(run)}`+(right==Q.length?' — رائع!':' — راجع المحطات وحاول مجددًا.');
+    paint();$('#lb').scrollIntoView({behavior:'smooth'});return}
+  const[q,o,c]=Q[qi];const opts=rand(o.map((t,j)=>[t,j]));
+  $('#qbox').innerHTML=`<div class="card"><strong>${ar(qi+1)} / ${ar(Q.length)} — ${q}</strong><div id="timer"><i></i></div>${opts.map(([t,j])=>`<button class="opt" data-j="${j}">${t}</button>`).join('')}</div>`;
+  let left=LIM;const bar=$('#timer i');
+  const fin=pick=>{clearInterval(tm);$$('#qbox .opt').forEach(x=>{x.disabled=true;if(+x.dataset.j==c)x.classList.add('ok')});
+    if(pick===c){right++;streak++;run+=10+Math.round(left/LIM*10)+Math.min(streak-1,3)*5;star('m'+qi)}else{streak=0;if(pick!==null)$$('#qbox .opt').find(x=>+x.dataset.j==pick).classList.add('no')}
+    $('#score').textContent='نقاطك الآن: '+ar(run)+(streak>1?` · تتابع ${ar(streak)} 🔥`:'');
+    setTimeout(()=>{qi++;ask()},1300)};
+  $$('#qbox .opt').forEach(b=>b.addEventListener('click',()=>fin(+b.dataset.j)));
+  tm=setInterval(()=>{left-=.1;bar.style.width=Math.max(0,left/LIM*100)+'%';if(left<=0)fin(null)},100);
+}
+function begin(){qi=0;right=0;streak=0;run=0;$('#score').textContent='';ask()}
+$('#qstart').onclick=begin;
+
+// open questions
+const O=[['أتأمّل وأجيب','ما المزيّة التي تمتاز بها صلاة الفجر عن غيرها من الصلوات؟','تشهدها ملائكة الليل وملائكة النهار، قال تعالى: «إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا».'],['أفكّر','ما العوامل التي تساعد على المحافظة على الصلوات عمومًا، وصلاة الفجر خصوصًا؟','صدق النية والدعاء، والنوم مبكرًا وترك السهر، وأذكار النوم، والمنبّه أو من يوقظك، والصحبة الصالحة، واستحضار أن من صلّى الفجر فهو في ذمة الله.'],['أفكّر','تقدّم معك سورةٌ تُسمّى «الشافية»؛ لأن قراءتها على المريض من أسباب شفائه بإذن الله. ما هذه السورة؟','سورة الفاتحة.'],['أستنبط','قال ﷺ: «أفضل الصلاة بعد الصلاة المكتوبة الصلاة في جوف الليل» (رواه مسلم 1163). ما الآية التي تدلّ على هذا المعنى من آيات الدرس؟','قوله تعالى: «وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَّكَ» (الآية ٧٩).']];
+$('#open').innerHTML=O.map(([t,q,a],i)=>`<div class="card rev" data-star="o${i}"><span class="tag">${t}</span><p><strong>${q}</strong></p><button>اكشف الإجابة</button><div class="a">${a}</div></div>`).join('');
+revs('#open .rev button');
+
+// project
+const J=[['الفرق بين الرقية الشرعية والمحرّمة','الشرعية: بكلام الله وأسمائه وصفاته والأدعية المأثورة، بلسانٍ مفهوم، مع اعتقاد أن الشفاء من الله وحده. والمحرّمة: طلاسم وكلامٌ مجهول أو استعانة بغير الله.'],['علامات كذب الراقي ودجله','يسأل عن اسم الأم، ويطلب أثرًا من المريض، ويكتب طلاسم ومربعات، ويطلب الذبح لغير الله، ويدّعي معرفة الغيب.'],['أشهر ما يُقرأ في الرقية','الفاتحة، وآية الكرسي، وخواتيم البقرة، والإخلاص والمعوّذتان، ودعاء: «أذهب البأس ربَّ الناس، اشفِ وأنت الشافي…».']];
+$('#proj').innerHTML=J.map(([t,d],i)=>`<details class="card acc" data-star="p${i}"><summary>${t}</summary><p>${d}</p></details>`).join('');
+$$('#proj .acc').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)star(d.dataset.star)}));
+
+// leaderboard
+$('#nm').value=load(NK,'');
+async function board(){
+  if(API){try{return await(await fetch(API)).json()}catch(e){$('#lbmsg').textContent='تعذّر الاتصال بلوحة المتصدرين المشتركة، تظهر نتائج جهازك فقط.'}}
+  return load(LK,[]);
+}
+async function showBoard(){
+  const b=(await board()).filter(r=>r&&typeof r.name=='string').sort((a,c)=>c.pts-a.pts).slice(0,10),me=$('#nm').value.trim();
+  $('#lbl').innerHTML=b.length?b.map((r,i)=>`<li class="${r.name==me?'me':''}"><b>${ar(i+1)}</b><span>${esc(r.name)}</span><em>${ar(+r.pts||0)}</em></li>`).join(''):'<li>لا توجد نتائج بعد. كن الأول!</li>';
+}
+$('#submit').addEventListener('click',async()=>{
+  const name=$('#nm').value.trim().slice(0,20);if(!name){$('#lbmsg').textContent='اكتب اسمًا مستعارًا أولًا.';return}
+  save(NK,name);const rec={name,pts:points()};
+  if(API){try{await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(rec)})}catch(e){$('#lbmsg').textContent='تعذّر الإرسال للوحة المشتركة.'}}
+  else{const b=load(LK,[]).filter(r=>r.name!=name);b.push(rec);save(LK,b)}
+  $('#lbmsg').textContent='تم تسجيل '+ar(rec.pts)+' نقطة.';showBoard()});
+$('#share').addEventListener('click',async()=>{const d={title:document.title,text:'جرّب درس تفسير سورة الإسراء التفاعلي',url:location.href};
+  try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(location.href);$('#lbmsg').textContent='تم نسخ الرابط.'}}catch(e){}});
+showBoard();
+
+$('#reset').addEventListener('click',()=>{got.clear();quizPts=0;save(KEY,[]);save(QK,0);paint();window.scrollTo({top:0,behavior:'smooth'})});
+
+TOTAL=new Set([...$$('[data-star]').map(e=>e.dataset.star),'arc0','arc1','arc2','arc3','arc4','a787','a781','story','tj',...Q.map((_,i)=>'m'+i)]).size;
+paint();
+}
+</script>
+</body>
+</html>
